@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Sweaty Betty’s Camp — Burning Man</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --sand: #f6ead7;
+      --sunrise: #f4a261;
+      --ember: #e76f51;
+      --clay: #7a5c4d;
+      --ink: #2b211d;
+      --card: rgba(255,255,255,0.7);
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: "Inter", sans-serif;
+      background: var(--sand);
+      color: var(--ink);
+      line-height: 1.6;
+    }
+
+    h1, h2, h3 {
+      font-family: "Playfair Display", serif;
+    }
+
+    /* HERO */
+    .hero {
+      height: 90vh;
+      background: url('images/BM4.jpg') center/cover no-repeat;
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      color: white;
+    }
+
+    .hero::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(
+        to bottom,
+        rgba(0,0,0,0.35),
+        rgba(0,0,0,0.65)
+      );
+    }
+
+    .hero-content {
+      position: relative;
+      max-width: 900px;
+      padding: 20px;
+    }
+
+    .hero h1 {
+      font-size: 3.5rem;
+      margin-bottom: 15px;
+      letter-spacing: 0.5px;
+    }
+
+    .hero p {
+      font-size: 1.2rem;
+      opacity: 0.95;
+    }
+
+    .cta-row {
+      margin-top: 25px;
+      display: flex;
+      gap: 12px;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      padding: 12px 20px;
+      border-radius: 999px;
+      text-decoration: none;
+      font-weight: 600;
+      transition: 0.2s ease;
+      display: inline-block;
+    }
+
+    .btn-primary {
+      background: var(--sunrise);
+      color: white;
+    }
+
+    .btn-primary:hover {
+      background: var(--ember);
+    }
+
+    .btn-secondary {
+      border: 1px solid white;
+      color: white;
+      background: transparent;
+    }
+
+    .btn-secondary:hover {
+      background: rgba(255,255,255,0.15);
+    }
+
+    /* SECTIONS */
+    section {
+      padding: 80px 20px;
+    }
+
+    .container {
+      max-width: 1050px;
+      margin: auto;
+    }
+
+    h2 {
+      font-size: 2.2rem;
+      margin-bottom: 20px;
+      color: var(--clay);
+    }
+
+    p {
+      margin-bottom: 14px;
+      font-size: 1.05rem;
+    }
+
+    /* GRID IMAGES */
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 18px;
+      margin-top: 30px;
+    }
+
+    .grid img {
+      width: 100%;
+      border-radius: 14px;
+      object-fit: cover;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.12);
+    }
+
+    /* CARDS */
+    .card {
+      background: var(--card);
+      padding: 25px;
+      border-radius: 16px;
+      backdrop-filter: blur(8px);
+      box-shadow: 0 10px 30px rgba(0,0,0,0.06);
+    }
+
+    ul {
+      margin-left: 20px;
+      margin-top: 10px;
+    }
+
+    li {
+      margin-bottom: 8px;
+    }
+
+    /* CTA */
+    .cta {
+      text-align: center;
+      background: linear-gradient(135deg, #f6d7b0, #f4a261);
+      color: white;
+    }
+
+    .cta h2 {
+      color: white;
+    }
+
+    .cta p {
+      max-width: 600px;
+      margin: 0 auto 20px;
+    }
+
+    /* FOOTER */
+    footer {
+      text-align: center;
+      padding: 40px;
+      background: var(--clay);
+      color: white;
+    }
+
+    /* RESPONSIVE */
+    @media (max-width: 768px) {
+      .hero h1 {
+        font-size: 2.4rem;
+      }
+
+      .grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<!-- HERO -->
+<header class="hero">
+  <div class="hero-content">
+    <h1>Sweaty Betty’s Camp</h1>
+    <p>A 15+ year Burning Man home for connection, care, and dusty miracles.</p>
+
+    <div class="cta-row">
+      <a class="btn btn-primary" href="#apply">Apply to Join</a>
+      <a class="btn btn-secondary" href="#about">Learn More</a>
+    </div>
+  </div>
+</header>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="container">
+    <h2>About the Camp</h2>
+
+    <div class="card">
+      <p>
+        Sweaty Betty’s has been a placed Burning Man camp for over 15 years.
+        We’re located on the inner streets in the 7:30 sector—close enough to the action,
+        but far enough from the Esplanade to actually sleep.
+      </p>
+
+      <p>
+        We’re a <strong>small, tight-knit camp capped at 20 people</strong>,
+        designed to foster real relationships and lasting connection.
+      </p>
+
+      <p>
+        Our vibe is relaxed, chill, and laid back. Compared to many larger camps,
+        expectations are light—but participation and co-creation are always welcome.
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY 1 -->
+<section>
+  <div class="container">
+    <h2>Life on Playa</h2>
+    <div class="grid">
+      <img src="images/BM1.jpg" alt="Camp life">
+      <img src="images/BM2.jpg" alt="Camp life">
+    </div>
+  </div>
+</section>
+
+<!-- OFFERINGS -->
+<section>
+  <div class="container">
+    <h2>What We Offer</h2>
+
+    <div class="card">
+      <p>
+        Our main offering is our <strong>playa-famous Hair Washing Salon</strong>,
+        using low-water techniques to restore dusty, encrusted hair back to life.
+        The gratitude we receive is immense—our guest book is filled with heartfelt thank-yous,
+        and we’ve literally saved people from shaving their heads.
+      </p>
+
+      <p><strong>Secondary offerings include:</strong></p>
+      <ul>
+        <li>Massage</li>
+        <li>Air-conditioned cool “room”</li>
+        <li>Daily guided morning meditation</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY 2 -->
+<section>
+  <div class="container">
+    <h2>The Camp Space</h2>
+    <div class="grid">
+      <img src="images/BM5.jpg" alt="Camp space">
+      <img src="images/BM6.jpg" alt="Camp space">
+    </div>
+  </div>
+</section>
+
+<!-- RESPONSIBILITIES -->
+<section>
+  <div class="container">
+    <h2>Camp Life & Responsibilities</h2>
+
+    <div class="card">
+      <p>
+        Camp dues are typically <strong>$450–$700</strong>, depending on final camp size.
+      </p>
+
+      <p>
+        Each camper is expected to contribute lightly—usually a shift in the salon
+        (as a line manager or washing instructor). Optional help with dinner prep is welcome,
+        but not heavily required.
+      </p>
+
+      <p>
+        If you want to contribute more, there are always opportunities to co-create improvements
+        to the salon or offer something in our community space or chill room.
+      </p>
+
+      <p>
+        We request <strong>low/no alcohol within camp</strong> to maintain a relaxed, grounded atmosphere.
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- AMENITIES -->
+<section>
+  <div class="container">
+    <h2>Amenities</h2>
+
+    <div class="card">
+      <ul>
+        <li>Fully equipped kitchen (stove, sink, cookware, spices)</li>
+        <li>Large coolers for shared food storage</li>
+        <li>Community gathering space</li>
+        <li>Air-conditioned chill environment</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- BUILD TEAM -->
+<section>
+  <div class="container">
+    <h2>Build Team</h2>
+
+    <div class="card">
+      <p>
+        If you’d like extra time on playa and want to connect with the core crew,
+        we have build team spots available. Come early, help set up camp,
+        and ease into the rhythm before gates open.
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- PRINCIPLES -->
+<section>
+  <div class="container">
+    <h2>Our Values</h2>
+
+    <div class="card">
+      <p>
+        We are deeply aligned with the <strong>10 Principles of Burning Man</strong>,
+        and strive to embody them in how we build, host, and show up for each other.
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section id="apply" class="cta">
+  <div class="container">
+    <h2>Join Sweaty Betty’s</h2>
+    <p>
+      If you’re looking for a small, intentional camp where you can actually know everyone,
+      contribute meaningfully, and be part of something warm in the middle of the dust,
+      we’d love to hear from you.
+    </p>
+
+    <div class="cta-row">
+      <a class="btn btn-primary" href="#">Apply to Join</a>
+      <a class="btn btn-secondary" href="#">Contact Us</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>🔥 Sweaty Betty’s Camp — Burning Man 🔥</p>
+</footer>
+
+</body>
+</html>
